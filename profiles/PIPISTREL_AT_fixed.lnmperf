@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>PIPISTREL_AT_fixed</Name>
+      <AircraftType>ALPI</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: table-by-name (cruise/climb/descent per type; fuel from acf). acf: Pipistrel\Pipistrel AT-FIXED\PIPISTREL_AT_fixed.acf. Madot Pipistrel Alpha Trainer-FIXED PROP</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>22.500</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>79.124</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>31.500</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>117.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>36.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>80.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>30.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>130.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>18.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>125.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Cessna 208</Name>
+      <AircraftType>C208</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (C208): https://aopa.org/go-fly/aircraft-and-ownership/aircraft-fact-sheets/cessna-208b-grand-caravan + memory (cruise/climb/descent per type; fuel from acf). acf: Cessna\Cessna 208B Grand Caravan\208.acf. Gerald Rader AKA 3point Cessna Grand Caravan 208B</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>190.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>19.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>2157.280</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>399.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>154.800</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>420.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>110.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>900.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>380.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>172.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>250.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

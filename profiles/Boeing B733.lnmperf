@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Boeing B733</Name>
+      <AircraftType>B733</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (B733): https://www.skybrary.aero/index.php/B733 (search snippet: climb 165/2500, 270/2000, 270/1400, M.70/1000; cruise 429 TAS M.75; desc M.70/800; TO 1600 m listed but kept 7500 ft); lower descent, FF memory (cruise/climb/descent per type; fuel from acf). acf: Boeing\737 Classic (IXEG)\B733.acf. IXEG International X-Plane Development Group Boeing 737-300 Published by X-Aviation</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>7500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>2800.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>280.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>34398.140</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>5880.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>386.100</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>8500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>350.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1450.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>5600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>429.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>335.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

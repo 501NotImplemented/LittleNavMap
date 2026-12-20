@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Dornier DO27H2</Name>
+      <AircraftType>DO27</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (DO27): https://planephd.com/research/dornier-do-27 (13 gph) + wikipedia 111 kt (cruise/climb/descent per type; fuel from acf). acf: Dornier\DO27H2 XP12\DO27H2.acf. Frank Trilling Dornier Do27H2</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>900.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>58.500</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>3.900</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>352.850</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>81.900</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>99.900</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>75.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>78.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>111.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>50.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>105.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

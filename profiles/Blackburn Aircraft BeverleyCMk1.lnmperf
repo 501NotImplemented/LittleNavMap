@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Blackburn Aircraft BeverleyCMk1</Name>
+      <AircraftType>BEVE</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (BEVE): https://en.wikipedia.org/wiki/Blackburn_Beverley (150 kt @ 8000 ft, TO 790 yd) ; FF memory (cruise/climb/descent per type; fuel from acf). acf: Blackburn Aircraft\Blackburn Beverly CMK1\BeverleyCMk1.acf. MarcelleO Blackburn Beverley C.Mk1</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1800.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>120.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>47133.902</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>2520.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>135.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>3600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>125.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>2400.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>150.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>150.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

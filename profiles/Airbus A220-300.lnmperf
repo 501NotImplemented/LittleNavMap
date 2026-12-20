@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Airbus A220-300</Name>
+      <AircraftType>BCS1</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: reference-memory (BCS1) (cruise/climb/descent per type; fuel from acf). acf: Airbus\A220-300\A220-300.acf. ZOMBIE STUDIOS Airbus A220-300</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>4800.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1850.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>185.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>37629.986</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>3885.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>402.300</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>6500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>310.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>3700.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>447.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>310.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2300.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

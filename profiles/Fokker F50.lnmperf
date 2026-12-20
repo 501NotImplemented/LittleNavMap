@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Fokker F50</Name>
+      <AircraftType>F50</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (F50): https://www.pprune.org/tech-log/printthread-9848-fokker-50-info-required.html (700-800 kg/h, TO 1305 m) (cruise/climb/descent per type; fuel from acf). acf: Fokker\Carenado Fokker 50\F50.acf. Carenado Fokker F50</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>4300.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>825.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>82.500</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>8818.270</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1732.500</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>234.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>2200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>180.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1400.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1650.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>260.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>650.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>240.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

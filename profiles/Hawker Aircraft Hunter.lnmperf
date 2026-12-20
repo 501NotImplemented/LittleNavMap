@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-20T16:38:21+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Hawker Aircraft Hunter</Name>
+      <AircraftType>HUNT</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-20. Source: table (cruise/climb/descent per type; fuel from acf). acf: Hawker Aircraft/Hawker Hunter FGA.9/Hunter.acf. Dan Hopgood, from Virtavia 3D model Classic Transonic Fighter / ground attack aircraft</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1750.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>175.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>3048.623</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>3675.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>405.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>5000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>320.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>7000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>3500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>450.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>360.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>4000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

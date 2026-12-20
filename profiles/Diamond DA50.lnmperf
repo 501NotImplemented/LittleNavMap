@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Diamond DA50</Name>
+      <AircraftType>DA50</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (DA50): https://diamondaircraft.com/en/private-owners/aircraft/da50/tech-specs/ (cruise/climb/descent per type; fuel from acf). acf: Diamond\Diamond DA50RG\DA50.acf. Aerobask and SkunkCrafts The Diamond DA50 is a five-place, single-engine, composite aircraft, equipped with a Continental CD-300 diesel engine.</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2430.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>65.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>4.350</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>318.936</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>91.350</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>154.800</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>110.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>100.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>87.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>172.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>40.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>172.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>FokkerB4</Name>
+      <AircraftType>ZZZZ</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: Fokker\Fokker B.IV\FokkerB4.acf. Rico van Dijk Fokker B-IVa Flying Yacht</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>34.781</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.319</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>1069.242</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>48.694</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>76.950</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>60.650</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>55.575</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>46.375</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>85.500</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>22.550</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>81.225</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

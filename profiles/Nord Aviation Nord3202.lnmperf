@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Nord Aviation Nord3202</Name>
+      <AircraftType></AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: Nord Aviation\Nord3202_XP12\Nord3202.acf. Restauravia Avion d'entrainement Nord 3202, Original model P3D by A.Chancel / Restauravia</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>41.016</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.734</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>342.157</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>57.422</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>106.875</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>70.625</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>77.188</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>54.688</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>118.750</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>25.875</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>112.812</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

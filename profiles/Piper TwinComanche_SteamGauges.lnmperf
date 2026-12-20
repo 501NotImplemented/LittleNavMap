@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Piper TwinComanche_SteamGauges</Name>
+      <AircraftType>PA30</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (PA30): https://aopa.org/go-fly/aircraft-and-ownership/aircraft-fact-sheets/piper-pa30-twin-comanche + planeandpilotmag (cruise/climb/descent per type; fuel from acf). acf: Piper\vFlyteAir_TwinComanche_V12\TwinComanche_SteamGauges.acf. Walker Guthrie, Igor Kirilove, Mario Donick 1964 PA30 Twin Comanche with Lycoming IO-320 engines Steam Gauges version</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1570.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>77.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>5.150</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>697.624</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>108.150</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>153.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>125.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>100.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>103.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>60.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

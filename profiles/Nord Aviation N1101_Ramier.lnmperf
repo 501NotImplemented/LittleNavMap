@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Nord Aviation N1101_Ramier</Name>
+      <AircraftType></AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: Nord Aviation\Nord1101_Ramier_XP12\N1101_Ramier.acf. Restauravia Avion de liaison et d'entrainement Nord1101 Ramier</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>50.812</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>3.388</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>406.312</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>71.138</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>153.900</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>86.300</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>111.150</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>67.750</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>171.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>31.100</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>162.450</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

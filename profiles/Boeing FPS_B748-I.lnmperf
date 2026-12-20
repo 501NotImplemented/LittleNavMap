@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Boeing FPS_B748-I</Name>
+      <AircraftType>B748</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (B748): https://skybrary.aero/aircraft/b748 (search snippet: climb 260/2500, 260/2000, M.85/~1000; cruise 510 TAS M.86; TO 3190 m per mirror); descent, FF memory (cruise/climb/descent per type; fuel from acf). acf: Boeing\FPS_B748_XP12_3.05\FPS_B748-I.acf. Ricardo Bolognini, Javier Cortes, George Garrido Boeing 747-8</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>10470.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>11000.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>1100.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>409188.680</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>23100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>459.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>36000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>390.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1550.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>22000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>510.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>6000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

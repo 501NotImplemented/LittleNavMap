@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>De Havilland Caribou</Name>
+      <AircraftType>DHC4</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (DHC4): https://airvectors.net/avdhc4.html (158 kt) + memory FF/TO (cruise/climb/descent per type; fuel from acf). acf: De Havilland\DeHavilland DHC-4 Caribou\Caribou.acf. Gerald Rader AKA 3point DHC-4 C-7A Caribou</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>810.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>54.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>4818.960</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1134.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>142.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>1500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>120.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1080.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>158.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>160.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

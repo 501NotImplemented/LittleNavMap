@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Boeing Stearman_special</Name>
+      <AircraftType>STEA</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: reference-memory (STEA) (cruise/climb/descent per type; fuel from acf). acf: Boeing\Stearman Special\Stearman_special.acf. Paolo Matricardi-Leen de Jager Boeing/Stearman Special - 450Hp Wasp Junior Engine</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>56.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>3.750</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>304.580</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>78.750</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>76.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>95.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>70.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>75.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>85.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>40.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>85.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

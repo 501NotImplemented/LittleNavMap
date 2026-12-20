@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Laminar Research Baron_58</Name>
+      <AircraftType>BE58</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (BE58): https://beechcraft.txtav.com/baron-g58 + planeandpilotmag 2008 G58 (cruise/climb/descent per type; fuel from acf). acf: Laminar Research\Beechcraft Baron 58\Baron_58.acf. Tom Kyler/Jim Gregory Beechcraft Baron B58</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2350.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>139.500</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>9.300</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>1164.000</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>195.300</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>175.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>220.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>120.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1200.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>186.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>195.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>80.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>195.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

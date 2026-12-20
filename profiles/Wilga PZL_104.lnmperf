@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Wilga PZL_104</Name>
+      <AircraftType>PZ4M</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (PZ4M): https://planephd.com/research/pzl-pzl-104-wilga-80 + planeandpilotmag (cruise/climb/descent per type; fuel from acf). acf: PZL\Thranda12_Wilga_PZL_104_2000\Wilga PZL_104.acf. Thranda Design PZL 104 for X-Plane 12</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>630.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>60.750</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>4.050</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>584.328</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>85.050</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>79.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>96.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>60.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>81.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>88.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>40.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>88.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

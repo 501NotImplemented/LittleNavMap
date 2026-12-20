@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>McDonnel Douglas Rotate-MD-11</Name>
+      <AircraftType>MD11</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (MD11): skybrary MD11 via mirror https://drupal.imibo.com/aircraft/md11 (search snippet: TO 3100 m; climb 190/2000, 300/2200, 300/1800, M.80/1000; cruise 500 TAS M.83; desc M.83/1000, 300/3000, 250/1500); FF memory (cruise/climb/descent per type; fuel from acf). acf: McDonnel Douglas\Rotate-MD-11F\Rotate-MD-11.acf. (c) 2013-2026 Juan Alcon, Ivan Arroyo, Alfredo Torrado Rotate MD-11F</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>10170.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>8250.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>825.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>250538.681</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>17325.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>450.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>27000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>400.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>16500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>500.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>4500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>390.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1550.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

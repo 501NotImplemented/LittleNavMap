@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Airbus A350_xp12</Name>
+      <AircraftType>A359</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (A359): https://skybrary.aero/aircraft/a359 (via search snippet/mirror: climb 220/3000, 300/2300, 300/1600, M.82/1400; cruise 487 TAS M.85); descent, FF, runway memory (cruise/climb/descent per type; fuel from acf). acf: Airbus\Flight_Factor_A350-900_v1.7.4\A350_xp12.acf. FlightFactor and ToLiss</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>9000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>6500.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>650.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>238426.000</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>13650.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>438.300</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>20000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>400.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>13000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>487.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>3200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2300.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

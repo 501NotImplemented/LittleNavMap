@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Laminar Research Cessna_CitationX</Name>
+      <AircraftType>C750</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (C750): https://skybrary.aero/aircraft/c750 (search snippet: TO 1740 m; climb 155/3500, 320/?, 320/2500, M.79/1500; cruise 550 TAS M.90 -&gt; used 525 normal cruise per globalair.com; desc M.88/1000); FF memory (cruise/climb/descent per type; fuel from acf). acf: Laminar Research\Cessna Citation X\Cessna_CitationX.acf. Massimo Durando - Alex Unruh - Philipp Ringler - Daniela Rodriguez Careri Equipped with AE-3007-C1 engines</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5710.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1500.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>150.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>12640.070</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>3150.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>472.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>5500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>415.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2100.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>3000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>525.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>900.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

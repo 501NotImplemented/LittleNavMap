@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Laminar Research A330_AI</Name>
+      <AircraftType>A333</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory (cruise/climb/descent per type; fuel from acf). acf: Laminar Research\Airbus A330-300\A330_AI.acf. Alex Unruh, Rodrigo Fernandez, Massimo Durando, Jim Gregory, Marco Auer Airbus long range widebody twin</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>7550.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>6250.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>625.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>233490.688</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>13125.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>427.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>19000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>385.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1400.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>12500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>475.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>3000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

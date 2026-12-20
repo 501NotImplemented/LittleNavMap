@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Fokker FH227</Name>
+      <AircraftType>FH227</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: reference-memory (FH227) (cruise/climb/descent per type; fuel from acf). acf: Fokker\Fairchild Hiller_FH227_XP12_v2.1\FH227.acf. Flight model : Pedro van Leeuwen / Blender model : Flyingtak1 Flight model is based on Fairchild FH227. XP v1141 v1.1 2023 by Pedrovl</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>800.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>80.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>8863.860</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1680.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>229.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>2100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>165.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1200.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>255.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>700.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>230.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Icarus C42-Floats</Name>
+      <AircraftType>C42</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (C42): https://www.comco-ikarus.de/wp-content/uploads/2024/04/Comco_A4_2024_Online_Rev4.pdf + pilotmix (cruise/climb/descent per type; fuel from acf). acf: Icarus\Ikarus C42 1.2\C42-Floats.acf. Barry Roberts Ikarus C42 version 2.5</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1050.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>15.750</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>99.910</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>22.050</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>85.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>27.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>60.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>21.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>95.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>15.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>95.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

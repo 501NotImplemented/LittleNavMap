@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Airbus A340-600_StdDef</Name>
+      <AircraftType>A346</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (A346): https://www.skybrary.aero/index.php/A346 (search snippet: TO 3140 m; climb 175/1500, 290/1200, 290/1000, M.81/800; cruise 480 TAS M.82); descent, FF memory (cruise/climb/descent per type; fuel from acf). acf: Airbus\ToLissA346_V1p3p1\A340-600_StdDef.acf. GlidingKiwi A340-642</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>10300.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>8750.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>875.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>359870.000</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>18375.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>432.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>28000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>385.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1050.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>17500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>480.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>4500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Antonov an-26</Name>
+      <AircraftType>AN26</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (AN26): https://urga.com.ua/en/samolet-an-26.html (900 kg/h) + memory (cruise/climb/descent per type; fuel from acf). acf: Antonov\An-26_ce\an-26.acf. Original by Andrey Kozyaruk(Felis), and Pavel Krupnykov(skyteacher) Antonov An-26 (Twin Turboprop)</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>4100.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>990.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>99.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>11761.657</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>2079.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>213.300</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>2700.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>175.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1100.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1980.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>237.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>900.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>230.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

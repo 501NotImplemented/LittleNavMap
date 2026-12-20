@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Piper JF_PA28_Arrow</Name>
+      <AircraftType>P28R</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (P28R): https://www.euroga.org/forums/aircraft/14737-lycomming-io-360-c1c6-rpm-question (TO memory) (cruise/climb/descent per type; fuel from acf). acf: Piper\JF12_PA28_Arrow\JF_PA28_Arrow.acf. JustFlight PA28 Arrow</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1600.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>47.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>3.150</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>419.040</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>66.150</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>123.300</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>72.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>90.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>63.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>137.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>36.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>137.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

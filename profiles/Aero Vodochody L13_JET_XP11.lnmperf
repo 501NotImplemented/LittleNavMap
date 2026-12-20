@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Aero Vodochody L13_JET_XP11</Name>
+      <AircraftType></AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: Aero Vodochody\MLADG_L_13_XP12_2301\L13_JET_XP11.acf. ML Glider plane based on th L-13 Blanik with a small jet engine</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>400.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>40.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>42.770</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>840.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>270.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>1200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>270.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>800.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>300.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>400.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>370.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2200.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

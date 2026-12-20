@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Edgley Optica</Name>
+      <AircraftType>OPCA</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (OPCA): https://en.wikipedia.org/wiki/Edgley_Optica (FF derived, TO memory) (cruise/climb/descent per type; fuel from acf). acf: Edgley\Edgley Optica\Optica.acf. John Bray Edgley Optica</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>41.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.750</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>384.927</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>57.750</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>67.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>70.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>60.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>55.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>75.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>30.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>75.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

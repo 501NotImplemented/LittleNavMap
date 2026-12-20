@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Airbus a321_XP11_StdDef</Name>
+      <AircraftType>A321</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (A321): https://www.skybrary.aero/index.php/A321 (via search snippet: TO 2210 m; climb 175/2500, 290/2000, 290/1800, M.78/1000; cruise 450 TAS M.79; desc from A21N page M.78/1000, 290/3500); FF memory (cruise/climb/descent per type; fuel from acf). acf: Airbus\A321\a321_XP11_StdDef.acf. Gliding Kiwi A321 with high fidelity system modelling</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>7250.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>3100.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>310.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>67400.450</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>6510.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>405.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>10000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>385.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>6200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>450.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>365.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

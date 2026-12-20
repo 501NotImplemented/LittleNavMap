@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-20T16:38:21+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Embraer E190_XP11</Name>
+      <AircraftType>E190</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-20. Source: web-verified (E190): https://www.skybrary.aero/index.php/E190 (search snippet: TO 1598 m; climb 200/3400, 270/2800, 270/~2200; cruise 460 TAS M.78; desc M.78/2000); FF memory (cruise/climb/descent per type; fuel from acf). acf: Embraer/Embraer E-Jets Family/E190_XP11.acf. Marko Mamula Embraer E190</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5240.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>2150.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>215.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>27738.120</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>4515.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>414.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>7000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>380.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2100.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>4300.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>460.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2050.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

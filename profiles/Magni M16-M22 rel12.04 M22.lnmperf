@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Magni M16-M22 rel12.04 M22</Name>
+      <AircraftType>MAGNI</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (MAGNI): web: M16 cruise 145 km/h, ~18-21 L/h, takeoff 230 ft (PRA) (cruise/climb/descent per type; fuel from acf). acf: Magni M16-M22 rel12.04\XP11\Aircraft\3DReal\Magni M22\M22.acf. 3DReal Magni M22 Voyager</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>230.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>21.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>123.177</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>29.400</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>70.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>32.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>55.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>900.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>28.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>78.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>17.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>65.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

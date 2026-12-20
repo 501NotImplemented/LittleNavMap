@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>ATR72</Name>
+      <AircraftType>AT76</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (AT76): https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf (cruise/climb/descent per type; fuel from acf). acf: ATR\Aerosoft ATR 72-500\ATR72.acf. ATGCAB (Alfredo Torrado &amp; Juan Alcon) ATR 72-500</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>4400.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>840.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>84.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>10694.250</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1764.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>247.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>2200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>190.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1300.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1680.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>275.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>800.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>240.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

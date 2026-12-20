@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Dassault f2000_wls_v2</Name>
+      <AircraftType>F2TH</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (F2TH): skybrary F2TH via mirror https://drupal.imibo.com/aircraft/f2th (search snippet: cruise 458 TAS M.80, TO 1640 m; climb/desc n/a); rest memory (cruise/climb/descent per type; fuel from acf). acf: Dassault\Falcon 2000LXS\f2000_wls_v2.acf. SebastiaanRV Falcon 2000LXS</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5380.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>950.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>95.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>16160.200</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1995.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>412.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>3200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>300.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1900.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>458.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>320.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

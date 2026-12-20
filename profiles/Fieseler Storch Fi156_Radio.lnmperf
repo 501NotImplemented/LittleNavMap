@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Fieseler Storch Fi156_Radio</Name>
+      <AircraftType>FI56</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: reference-memory (FI56) (cruise/climb/descent per type; fuel from acf). acf: Fieseler Storch\Storch 12_2_1\Fi156_Radio.acf. Paolo Matricardi (Updated by Danhopgood, Alpeggio &amp; FrMan) Fieseler Fi156 C-2 Storch, I./54-Russia, 1941</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>41.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.750</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>235.704</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>57.750</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>72.900</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>65.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>55.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>55.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>81.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>25.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>65.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Dassault FA_50</Name>
+      <AircraftType>FA50</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (FA50): https://skybrary.aero/aircraft/fa50 (search snippet: cruise 459 TAS, TO 1400 m; climb/desc n/a); rest memory (cruise/climb/descent per type; fuel from acf). acf: Dassault\XP11 Carenado Falcon 50_EX_v1.1\FA_50.acf. Carenado FA50EX</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>4590.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1000.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>100.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>15048.580</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>2100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>413.100</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>3600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>290.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>2000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>459.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>320.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

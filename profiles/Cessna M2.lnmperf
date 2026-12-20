@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Cessna M2</Name>
+      <AircraftType>C525</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (C525): skybrary C525 via mirror https://drupal.imibo.com/aircraft/c525 (search snippet: cruise 378 TAS M.65; climb/descent n/a -&gt; memory); FF memory (cruise/climb/descent per type; fuel from acf). acf: Cessna\Cessna Citation M2 v8 x12\M2.acf. christian-riviere at wanadoo.fr M2 mods by Denis Thomas Cessna Citation M2</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>3250.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>375.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>37.500</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>3197.120</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>787.500</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>340.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>1200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>250.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>750.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>378.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>250.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>280.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

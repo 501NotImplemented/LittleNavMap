@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Piper pa31t3</Name>
+      <AircraftType>PA31T3</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (PA31T3): https://all-aero.com/2025/03/16/piper-pa-31t-cheyenne-t-1020-t-1040-schafer-comanchero-750 (proxy Cheyenne I: 412 pph, TO 2444) (cruise/climb/descent per type; fuel from acf). acf: Piper\Piper PA-31T3 Chieftain ex-STMA v1141rs\pa31t3.acf. Shade Tree Micro Aviation Piper PA-31T3 Chieftain - XP  v1141 re-save &amp; mod pedrovl</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>250.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>25.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>1978.800</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>525.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>202.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>140.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>225.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>250.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>210.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

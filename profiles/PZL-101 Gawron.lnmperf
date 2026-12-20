@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>PZL-101 Gawron</Name>
+      <AircraftType>PZ01</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (PZ01): https://en.wikipedia.org/wiki/PZL-101_Gawron (cruise 130-155 km/h, TO run 102-110 m) ; FF memory (cruise/climb/descent per type; fuel from acf). acf: PZL\PZL-101 Gawron\PZL-101 Gawron.acf. Oleksandr Shyian The PZL-101 Gawron (rook) is a Polish agricultural and utility aircraft designed and built by WSK-Okecie</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>900.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>63.750</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>4.250</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>342.157</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>89.250</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>75.600</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>110.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>65.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>85.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>84.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>50.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>80.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>400.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

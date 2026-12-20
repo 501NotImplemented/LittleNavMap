@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Boeing b738_4k</Name>
+      <AircraftType>B738</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory (cruise/climb/descent per type; fuel from acf). acf: Boeing\738U_v2.S1.51\b738_4k.acf. Alex Unruh Boeing 737-800X</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>7550.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>2650.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>265.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>44680.140</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>5565.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>414.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>8500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>375.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1900.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>5300.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>460.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>1400.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>375.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1450.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Beechcraft MP_A36_Tip_Tanks</Name>
+      <AircraftType>BE36</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (BE36): https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/ (cruise/climb/descent per type; fuel from acf). acf: Beechcraft\Beechcraft Bonanza\MP_A36 Tip Tanks\MP_A36_Tip_Tanks.acf. Mihir Panchal Beechcraft Bonanza G36. Continental IO-550B engine - 300HP. McCauley 3 Blade Prop with a G1000 system.</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1920.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>68.250</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>4.550</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>663.480</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>95.550</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>153.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>108.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>105.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>91.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>50.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

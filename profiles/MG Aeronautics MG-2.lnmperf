@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>MG Aeronautics MG-2</Name>
+      <AircraftType></AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: MG Aeronautics\MG-2\MG-2.acf. Mark Greaves (xjs36uk) Therotetical, Light, composit, Low cost, cheap to run, Kit Plane, with 650cc Parallel Twin Motorcycle engine (60hp).</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>1500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>43.688</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.913</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>128.309</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>61.163</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>119.700</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>74.900</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>86.450</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>58.250</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>133.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>27.300</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>126.350</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

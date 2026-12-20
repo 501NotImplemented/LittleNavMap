@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Bell Helicopter V-22</Name>
+      <AircraftType>V22B</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (V22B): web/derived: 0.49 nm/gal at 266 kt -&gt; ~3600 lb/h (cruise/climb/descent per type; fuel from acf). acf: Bell Helicopter\V-22 Osprey XP12 1.1\V-22.acf. David Austin, Fabrice Kauffmann Military Medium Lift Tilt-Rotor</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>100.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>1800.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>180.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>18430.000</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>3780.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>216.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>4000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>200.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>3600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>240.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>2160.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>230.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

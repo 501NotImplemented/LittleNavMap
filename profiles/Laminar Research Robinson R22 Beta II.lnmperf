@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Laminar Research Robinson R22 Beta II</Name>
+      <AircraftType>R22</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: reference-memory (R22) (cruise/climb/descent per type; fuel from acf). acf: Laminar Research\Robinson R22 Beta II\Robinson R22 Beta II.acf. Marcel Felde - Massimo Durando - Daniela R. Careri - Brett Sumpter</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>100.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>24.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.400</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>173.145</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>50.400</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>86.400</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>55.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>53.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>48.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>96.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>29.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>70.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

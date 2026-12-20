@@ -1,0 +1,46 @@
+SKIP glider/no-engine Discus_B_CS/Discus_B_CS.acf
+SKIP glider/no-engine Schleicher/ASG29_B21_NG/ASG29_B21_NG.acf
+SKIP spacecraft Discovery_v1.01/Discovery_v1.acf
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-A10X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-AH64X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-ANT-20X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-AV8X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-B2X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-C30X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-CH47X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-DH88X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-DMD550X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-F16X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-F86-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-J10X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-J7W2X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-JU52X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-KA27X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-P-38X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-S38X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-SR71X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-VB-2X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-VBX-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-X29X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-XB70X-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-XF5FX-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-XF5UX-RC
+estimated-rc    VSRC  XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-XFY1X-RC
+table           DH82  De Havilland Sea Tiger
+table           DH82  De Havilland Tiger
+table           DH82  De Havilland Tiger Skis
+table           DH82  De Havilland Tiger Strakes
+table           E175  Embraer E175_XP11
+table           E195  Embraer E195_XP11
+table           HUNT  Hawker Aircraft Hunter
+web-verified (C208): https://aopa.org/go-fly/aircraft-and-ownership/aircraft-fact-sheets/cessna-208b-grand-caravan + memory C208  Cessna C208_Caravan_675
+web-verified (DO27): https://planephd.com/research/dornier-do-27 (13 gph) + wikipedia 111 kt DO27  Dornier DO_27_AFN
+web-verified (DV20): https://skybrary.aero/index.php/DV20 + pilotfriend (memory FF) DV20  Diamond DA20 Diamond-DA20
+web-verified (E170): https://skybrary.aero/aircraft/e170 (search snippet: TO 1644 m; climb 190/3400, 300/?; cruise 460 TAS M.78 and desc ?/2300, 300/2600 per mirror); upper climb bands, FF memory E170  Embraer E170
+web-verified (E170): https://skybrary.aero/aircraft/e170 (search snippet: TO 1644 m; climb 190/3400, 300/?; cruise 460 TAS M.78 and desc ?/2300, 300/2600 per mirror); upper climb bands, FF memory E170  Embraer E170_XP11
+web-verified (E190): https://www.skybrary.aero/index.php/E190 (search snippet: TO 1598 m; climb 200/3400, 270/2800, 270/~2200; cruise 460 TAS M.78; desc M.78/2000); FF memory E190  Embraer E190
+web-verified (E190): https://www.skybrary.aero/index.php/E190 (search snippet: TO 1598 m; climb 200/3400, 270/2800, 270/~2200; cruise 460 TAS M.78; desc M.78/2000); FF memory E190  Embraer E190_XP11
+web-verified (E190): https://www.skybrary.aero/index.php/E190 (search snippet: TO 1598 m; climb 200/3400, 270/2800, 270/~2200; cruise 460 TAS M.78; desc M.78/2000); FF memory E190  Embraer Lineage
+web-verified (E190): https://www.skybrary.aero/index.php/E190 (search snippet: TO 1598 m; climb 200/3400, 270/2800, 270/~2200; cruise 460 TAS M.78; desc M.78/2000); FF memory E190  Embraer Lineage_XP11
+web-verified (RV7): https://pilotfriend.com/experimental/acft7/36.htm + vansaircraft brochure (TO over 50ft est.) RV9   Vans RV-9A
+web-verified (TBM9): https://aviationweek.com/business-aviation/aircraft-overview/aircraft-overview-daher-tbm-940-tbm-960 (TO50 2380) + tbm.aero (59-64 gph) TBM9  Socata OpenTBM_910

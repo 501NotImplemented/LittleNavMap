@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Antonov An225-11</Name>
+      <AircraftType>A225</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (A225): web: 15.9 t/h cruise, ~30 t/h first hour (aerocorner, aviadejavu); rest memory (cruise/climb/descent per type; fuel from acf). acf: Antonov\An-225_Mriya_ &amp;_BURAN_4.7.6\An225-11.acf. Zeheron, Gary Hunter, Ramzzess, Rihardstuka, Moostende, ph-Kim,2D panel by Mozhemkov,mod by Hangglider, MGouge Antonov  An-225  Mriya &amp; BURAN-Carrier</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>11500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>17500.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>1750.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>641544.966</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>36750.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>387.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>60000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>300.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>35000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>430.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>9000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>320.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1800.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

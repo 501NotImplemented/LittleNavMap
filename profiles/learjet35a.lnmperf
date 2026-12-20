@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>learjet35a</Name>
+      <AircraftType>LJ35</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (LJ35): https://skybrary.aero/aircraft/lj35 (search snippet: cruise 418 TAS M.81 (sic); initial climb ROC 3500; other bands n/a); rest memory (cruise/climb/descent per type; fuel from acf). acf: Learjet\Learjet 35A\learjet35a.acf. Gerald Rader AKA 3point Learjet 35A</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>5000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>650.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>65.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>6321.490</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1365.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>376.200</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>2200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>280.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1300.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>418.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>400.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>310.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-20T16:38:21+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>XP12-VSL-RCE-Vol.1-AU-v1.1.1 VSL-XF5UX-RC</Name>
+      <AircraftType>VSRC</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-20. Source: estimated-rc (cruise/climb/descent per type; fuel from acf). acf: XP12-VSL-RCE-Vol.1-AU-v1.1.1/VSL-XF5UX-RC.acf. JetManHuss - VSKYLABS (c)2026 RC Model - Twin prop electrical</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>0.400</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>2.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>3.880</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>1.050</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>50.400</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>1.200</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>39.200</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>1.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>56.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>0.500</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>50.400</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

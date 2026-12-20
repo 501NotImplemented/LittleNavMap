@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Ryan 747-400</Name>
+      <AircraftType>B744</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-01. Source: web-verified (B744): https://www.skybrary.aero/index.php/B744 (via search snippet: TO 3300 m; climb 215/1500, 300/1500, 300/1500, Mach/1500; cruise 510 TAS M.85; desc M.85/1000, 300/3000); FF memory (cruise/climb/descent per type; fuel from acf). acf: Ryan\Ryan Navion 205\liveries\Boeing B747-400 (Modified)\747-400.acf. Mohammad Gazzawi / Sergio Santagada / Javier Rollon / Jim Gregory / Honey Restore/ Havelland Archive B747-400</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>10830.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>11250.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>1125.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>374444.793</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>23625.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>459.000</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>36000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>380.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>22500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>510.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>6000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>390.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1550.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>
