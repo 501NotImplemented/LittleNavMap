@@ -102,3 +102,6 @@ Pull requests with better numbers for a type (with a source) are welcome.
 For flight simulation only. Not for real-world navigation or flight
 planning. Aircraft and product names belong to their respective owners;
 no files from the aircraft add-ons are included here.
+
+Xchecklist checklists for the same aircraft:
+[501NotImplemented/xchecklist](https://github.com/501NotImplemented/xchecklist).
