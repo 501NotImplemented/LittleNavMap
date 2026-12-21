@@ -264,7 +264,7 @@ ALIAS = [('mustang p','P51'),('p-51','P51'),('mustang','C510'),('citation x','C7
 FIX.update({'MIG29T':'MG29','MIG29K':'MG29','MIG29A':'MG29','YAK52':'YK52','P47D':'P47','HURRI1':'HURI','HURRI2':'HURI',
  'LIGHTN':'LTNG','T6A':'T6','T-7A':'T7A','AV8B':'HAR','B-29':'B29','A380':'A388','A330':'A333','333':'A333','3383':'A333',
  'A220':'BCS1','GLF650':'GLF6','GLF650ER':'GLF6','GLF550':'GLF5','B762F':'B762','DHC8A':'DH8A','PA44-180':'PA44',
- 'PA28A':'P28A','PA28-180':'P28A','PA28-161':'P28A','P28U':'P28A','PA-32-260':'PA32','G21G':'G21','AVRO/RJXX':'RJ1H',
+ 'PA28A':'P28A','PA28-180':'P28A','PA28-161':'P28A','PA-32-260':'PA32','G21G':'G21','AVRO/RJXX':'RJ1H',
  'BONE':'B1','B-1B':'B1','B-1A':'B1','C-SLTN':'PA24','F-RBCA':'A400','MIG':'MG23','AMI61':'MB39','PAN10':'MB39','PANAI':'MB39',
  'F-BERJ':'H75','ULM007':'VIRU','MLADG15':'MG15','A-6':'A6','EA-6B':'EA6B','ICONA5':'ICON','FDCT':'CTLS','MERLIN':'MERL',
  'MI-24':'MI-24','B2':'B2','E45X':'E45X','TOBA':'TOBA','KMAX/L':'KMAX/L'})
@@ -299,10 +299,30 @@ ALIAS2 = [('29_xp','L29'),('29r_xp','L29'),('29s_xp','L29'),('alpha_trainer','AL
 ALIAS2[:0] = [('hunter','HUNT')]
 ALIAS[:0] = ALIAS2
 FIX.update({'E19L':'E190','XG':'HUNT'})
+# Aircraft whose .acf has a wrong ICAO code, or whose name matches the alias of another type.
+# Checked against the .acf path before anything else.
+OVERRIDE = [(re.compile(p_, re.I), t_) for p_, t_ in [
+ (r'A-4[FN]\.acf$', 'A4'), (r'Jaguar_[^\\/]*\.acf$', 'JAGR'), (r'Fouga', 'FOUG'), (r'C-17_Globemaster', 'C17'),
+ (r'F117\.acf$', 'F117'), (r'HS125_700\.acf$', 'H25B'), (r'T-6A\.acf$', 'TEX2'), (r'B47_Pigling', 'B47G'),
+ (r'Albatros_DVa', 'ALBD'), (r'Albatross_(impair|mail|prototype)', 'DH91'),
+ (r'De Havilland.*Hornet (F1|F3|F4|F20|PR2|PR22|NF21)\.acf$', 'DH103'), (r'europa(tri|mono)', 'EUPA'),
+ (r'EP-3_Orion', 'P3'), (r'Lockheed.*[\\/]P38\.acf$', 'P38'), (r'Model14\.acf$', 'L14'), (r'Legacy_RG\.acf$', 'LEG2'),
+ (r'DHC6F\.acf$', 'DHC6'), (r'Turbo Otter', 'DH3T'), (r'B734(F|PAX)\.acf$', 'B734'),
+ (r'MS760_Paris', 'MS76'), (r'Alcyon\.acf$', 'MS73'), (r'Turbo_Arrow', 'P28U'),
+ (r'[\\/]breguet\.acf$', 'BR76'), (r'[\\/]ARC71\.acf$', 'ARC7'), (r'FokkerB4\.acf$', 'FOB4'),
+ (r'L13_JET', 'L13J'), (r'Aerolite_103', 'AL103')]]
+# OVERRIDE keys that are not ICAO type designators: the profile keeps the code from the .acf
+NO_ICAO = {'ALBD', 'DH91', 'DH103', 'BR76', 'ARC7', 'FOB4', 'L13J', 'AL103', 'MS73'}
+# aliases that may start in the middle of a word (awxdc3, omJu52, MesserschmittBf109); all others must start a word,
+# otherwise "atr" matches "europatri" and "hawk" matches "nighthawk"
+MIDWORD = {'dc3', 'ju52', 'bf109'}
+
 def guess(text):
     t = text.lower()
     for k, v in ALIAS:
-        if k in t: return v
+        if k in MIDWORD:
+            if k in t: return v
+        elif re.search(r'(?<![a-z0-9])' + re.escape(k), t.replace('_', ' ') if '_' not in k else t): return v
     return ''
 
 def parse(path):
@@ -363,11 +383,18 @@ for dirpath, dirs, files in os.walk(ROOT):
         icao = FIX.get(icao, icao)
         g = '' if icao in T else guess(rel + ' ' + (d.get('acf/_descrip') or ''))
         lookup = icao if icao in T else g
+        ov = next((t_ for p_, t_ in OVERRIDE if p_.search(rel)), None)
+        if ov:
+            lookup = ov; g = ''
+            if ov not in NO_ICAO: icao = ov
+            elif icao in T: icao = ''
         if not icao: icao = g
         desc = (d.get('acf/_descrip') or '').strip()
         author = (d.get('acf/_author') or d.get('acf/_studio') or '').strip()
         if re.search(r'orbiter|space shuttle', desc + ' ' + rel, re.I):
             report.append(f'SKIP spacecraft {rel}'); continue
+        if fn.lower() == 'nst.acf':
+            report.append(f'SKIP ship {rel}'); continue
         if d.get('acf/_is_glider') == '1' or not d['engines']:
             report.append(f'SKIP glider/no-engine {rel}'); continue
         top = rel.split(os.sep)[0]

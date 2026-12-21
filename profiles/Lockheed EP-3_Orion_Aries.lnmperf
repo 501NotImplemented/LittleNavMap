@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>Lockheed EP-3_Orion_Aries</Name>
-      <AircraftType>L10</AircraftType>
+      <AircraftType>P3</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph (cruise/climb/descent per type; fuel from acf). acf: Lockheed\Lockheed Martin  EP-3_Orion ARIES\Lockheed EP-3_Orion_Aries.acf. Almost Ready to Fly Kit  by Flyingtak1 reworked by henkfix Based on Lockheed L-188A Electra XP12_v1.1.1</Description>
+      <Description>Generated 2026-12-21. Source: table (cruise/climb/descent per type; fuel from acf). acf: Lockheed\Lockheed Martin  EP-3_Orion ARIES\Lockheed EP-3_Orion_Aries.acf. Almost Ready to Fly Kit  by Flyingtak1 reworked by henkfix Based on Lockheed L-188A Electra XP12_v1.1.1</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>1</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>1600.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>140.000</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>5000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>2250.000</ReserveFuelLbsGal>
       <RunwayType>HARD</RunwayType>
-      <TaxiFuelLbsGal>14.000</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>225.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>35875.450</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>294.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>148.500</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>4725.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>297.000</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>380.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>110.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>5500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>220.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>280.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>165.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>4500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>330.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>160.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>160.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>1800.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>300.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

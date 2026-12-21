@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -12,35 +12,35 @@
       <Name>Societe des Avions Rene Couzinet ARC71</Name>
       <AircraftType>F-AMBV</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: estimated (cruise/climb/descent per type; fuel from acf). acf: Societe des Avions Rene Couzinet\ARC71_Arc-en-Ciel\ARC71.acf. Berjuj83 - Restauravia Couzinet ARC 71 "Arc-en-Ciel"</Description>
+      <Description>Generated 2026-12-21. Source: reference-memory (ARC7) (cruise/climb/descent per type; fuel from acf). acf: Societe des Avions Rene Couzinet\ARC71_Arc-en-Ciel\ARC71.acf. Berjuj83 - Restauravia Couzinet ARC 71 "Arc-en-Ciel"</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>0</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>2700.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>136.406</ReserveFuelLbsGal>
-      <RunwayType>HARD</RunwayType>
-      <TaxiFuelLbsGal>9.094</TaxiFuelLbsGal>
+      <MinRunwayLengthFt>2500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>450.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>30.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>15908.000</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>190.969</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>128.250</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>630.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>115.200</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>233.250</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>92.625</SpeedKtsTAS>
-        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>850.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>85.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>181.875</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>142.500</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>128.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>84.750</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>135.375</SpeedKtsTAS>
-        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>300.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>125.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

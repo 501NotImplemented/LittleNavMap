@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>Boeing B734F</Name>
-      <AircraftType>B738</AircraftType>
+      <AircraftType>B734</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory (cruise/climb/descent per type; fuel from acf). acf: Boeing\Flight Course B737-400\B734F.acf. Vini Torres Boeing 737-400</Description>
+      <Description>Generated 2026-12-21. Source: web-verified (B734): https://skybrary.aero/aircraft/b734 (search snippet: climb 175/3000, 270/~2000, 270, M.70/1000; cruise 430 TAS M.75; desc M.74/1500, 270; TO 2000 m listed but kept 8200 ft); FF memory (cruise/climb/descent per type; fuel from acf). acf: Boeing\Flight Course B737-400\B734F.acf. Vini Torres Boeing 737-400</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>1</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>7550.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>2650.000</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>8200.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>2950.000</ReserveFuelLbsGal>
       <RunwayType>HARD</RunwayType>
-      <TaxiFuelLbsGal>265.000</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>295.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>42983.523</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>5565.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>414.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>6195.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>387.000</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>8500.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>375.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>1900.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>9000.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>355.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1500.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>5300.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>460.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>5900.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>430.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>1400.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>375.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>1450.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>1600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>330.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1900.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

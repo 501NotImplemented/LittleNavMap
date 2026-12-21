@@ -11,20 +11,20 @@ SKIP glider/no-engine Schleicher\ASG29_B21\ASG29_B21.acf
 SKIP glider/no-engine Sikorsky\Sikorsky S-76A\S-76A.acf
 SKIP glider/no-engine Socata\DAHER_SOCATA_TBM_850\TBM_850_ERIC_2.acf
 SKIP glider/no-engine Wassmer Aviation\WA28_Espadon_XP12\WA26_Espadon.acf
-estimated             Aero Vodochody L13_JET_XP11
-estimated             Aero Vodochody L13_JET_XP12
+reference-memory (L13J)       Aero Vodochody L13_JET_XP11
+reference-memory (L13J)       Aero Vodochody L13_JET_XP12
 estimated             Caudron C.561
 estimated             Caudron-Renault Caudron641typhon
 estimated             Genesis Ultralight v6 Genesis
-estimated             Laminar Research Aerolite_103
+reference-memory (AL103)       Laminar Research Aerolite_103
 estimated             MG Aeronautics MG-2
 estimated             Nord Aviation N1101_Ramier
 estimated             Nord Aviation Nord3202
-estimated             Nuclear sub target NST
+SKIP ship Nuclear sub target\NST.acf
 estimated             Siebel FH-104 1.0.0 FH-104
 estimated             Spectr-Aero SP-30
-estimated             europamono
-estimated             europamono-motorglider
+reference-memory (EUPA) EUPA  europamono
+reference-memory (EUPA) EUPA  europamono-motorglider
 estimated       A200S Aeromot A200S
 estimated       A200S Aeromot A200S_Winglets
 estimated       AE45  Aero Vodochody Ae-145
@@ -33,13 +33,13 @@ estimated       AG14  Anderson Greenwood AG14 AG14
 estimated       AM3   Aermacchi AM3C_Bosbok
 estimated       AM3   Aermacchi AM3C_Bosbok_Weapons
 estimated       AMFIB XP12-VSL New Polaris FIB AU v4.0 VSL Polaris AM-FIB
-estimated       ASB   Breguet Aviation breguet
+reference-memory (BR76) ASB   Breguet Aviation breguet
 estimated       CJ1   Corby starlet
 estimated       CV002 XP12-VSL Test-Pilot Contraventus AU v3.3 VSL Contra-Ventus
 estimated       CX300 Beta Technologies CX300
 estimated       CX300 Beta Technologies CX300_combi
 estimated       CX300 Beta Technologies CX300_pax
-estimated       F-AMBV Societe des Avions Rene Couzinet ARC71
+reference-memory (ARC7) F-AMBV Societe des Avions Rene Couzinet ARC71
 estimated       F119  Lockheed VSL_F-19
 estimated       FA600 Tensor Aero VSL FA Tensor-600X
 estimated       HABX  XP12-VSL SSC76-Haboob-X v1.1 VSL Haboob-X
@@ -56,7 +56,7 @@ estimated       SHRK  Shark.Aero shark
 estimated       SPHS  XP12-VSL SSC76-Spherescram v1.1 VSL Spherescram
 estimated       U15   Phoenix Air VSL Phoenix
 estimated       WAJU  VSL Junkers-A50-Junior
-estimated       ZZZZ  FokkerB4
+reference-memory (FOB4) ZZZZ  FokkerB4
 estimated-heli  DYH3  XP12-VSL Test-Pilot Dynali-H3 AU v3.1a VSL Dynali-H3
 estimated-heli  DYH3  XP12-VSL Test-Pilot Dynali-H3 AU v3.1a VSL Dynali-H3-Sport
 estimated-heli  EXPL  XP12-VSL 902X-NTR AU v1.09c Early Access VSL 902X
@@ -91,7 +91,7 @@ reference-memory (B26) B26   Glenn L. Martin Company b26b15
 reference-memory (B461) B461  British Aerospace JF_BAe_146_100
 reference-memory (B462) B462  British Aerospace JF_BAe_146_200
 reference-memory (B463) B463  British Aerospace JF_BAe_146_300
-reference-memory (B47) B47   Bell Helicopter B47_Pigling
+reference-memory (B47G) B47G  Bell Helicopter B47_Pigling
 reference-memory (B47) B47   Boeing B-47
 reference-memory (B47) B47   Boeing RB-47E
 reference-memory (B720) B720  Boeing_720
@@ -117,7 +117,7 @@ reference-memory (DR1) DR1   fokker_dr1 airshow
 reference-memory (DR1) DR1   fokker_dr1 wwi
 reference-memory (E135) E135  Embraer E135
 reference-memory (E135) E35L  Embraer Legacy
-reference-memory (E135) LEG2  Lancair Legacy_RG
+reference-memory (LEG2) LEG2  Lancair Legacy_RG
 reference-memory (E140) E140  Embraer E140
 reference-memory (E45X) E45X  Embraer E145XR
 reference-memory (E55P) E55P  Aerobask phenom300
@@ -210,7 +210,7 @@ reference-memory (L29) L29   Aero Vodochody 29_XP11
 reference-memory (L29) L29   Aero Vodochody 29_XP12
 reference-memory (LAMA) LAMA  Aérospatiale Lama
 reference-memory (LTNG) LTNG  English Electric EE_Lightning
-reference-memory (LTNG) LTNG  Lockheed P38
+table           P38   Lockheed P38
 reference-memory (M18) M18   PZL Dromader
 reference-memory (M346) M346  Leonardo DWSim_M346
 reference-memory (MB39) MB39  Aermacchi MB339A_61
@@ -344,8 +344,8 @@ table-by-name   G120  Grob Aircraft Grob120TP
 table-by-name   L5    Laminar Research L5_Sentinel
 table-by-name   LU2   Lockheed ER2
 table-by-name   LU2   Lockheed U2
-table-by-name   MS30  Morane-Saulnier Alcyon
-table-by-name   MS30  Morane-Saulnier MS760_Paris
+reference-memory (MS73)       Morane-Saulnier Alcyon
+table           MS76  Morane-Saulnier MS760_Paris
 table-by-name   Q2    Rutan Quickie Q2
 table-by-name   QX    Fairchild Republic MetroIII
 table-by-name   RALL  Socata MS893A
@@ -374,8 +374,8 @@ web-verified (A321): https://www.skybrary.aero/index.php/A321 (via search snippe
 web-verified (A321): https://www.skybrary.aero/index.php/A321 (via search snippet: TO 2210 m; climb 175/2500, 290/2000, 290/1800, M.78/1000; cruise 450 TAS M.79; desc from A21N page M.78/1000, 290/3500); FF memory A321  Airbus a321_XP11
 web-verified (A321): https://www.skybrary.aero/index.php/A321 (via search snippet: TO 2210 m; climb 175/2500, 290/2000, 290/1800, M.78/1000; cruise 450 TAS M.79; desc from A21N page M.78/1000, 290/3500); FF memory A321  Airbus a321_XP11_StdDef
 web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory A333  Airbus a330
-web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory A333  Boeing C-17_Globemaster_III
-web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory A333  Fouga CM-170
+web-verified (C17): https://skybrary.aero/aircraft/c17 (search snippet: climb 145/1000, 300/2000, 300/1500, M.74/1000; cruise 460 TAS M.76 -> 450 per af.mil fact sheet; TO 2360 m per mirror); descent, FF memory C17   Boeing C-17_Globemaster_III
+table           FOUG  Fouga CM-170
 web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory A333  Laminar Research A330
 web-verified (A333): https://www.skybrary.aero/index.php/A333 (via search snippet: TO 2300 m; climb 175/2000, 290/2000, 290/1300, M.80/1000); cruise, descent, FF memory A333  Laminar Research A330_AI
 web-verified (A339): https://skybrary.aero/aircraft/a339 (search snippet: climb 290/1500, 290/1200, M.80; cruise 475 TAS M.81); first band, descent, FF, runway memory A339  Airbus A330-900
@@ -412,8 +412,8 @@ web-verified (AR11): https://planeandpilotmag.com/aeronca-7ac-champion/ + planep
 web-verified (AS65): web: N3 operator planning 140 kt @ 305 kg/h (PPRuNe) AS65  Eurocopter dauphin
 web-verified (AT45): ATR data TOFL 1165 m; FF pprune AT45  ATR42
 web-verified (AT76): https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf AT76  ATR72
-web-verified (AT76): https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf AT76  europatri
-web-verified (AT76): https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf AT76  europatri-motorglider
+reference-memory (EUPA) EUPA  europatri
+reference-memory (EUPA) EUPA  europatri-motorglider
 web-verified (B1): derived from 265k lb fuel / intercontinental range (af.mil, aerocorner) + memory B1    Boeing B-1A
 web-verified (B1): derived from 265k lb fuel / intercontinental range (af.mil, aerocorner) + memory B1    Boeing B-1B
 web-verified (B1): derived from 265k lb fuel / intercontinental range (af.mil, aerocorner) + memory B1    Rockwell International B-1B
@@ -426,8 +426,8 @@ web-verified (B732): https://skybrary.aero/index.php/Boeing_737-200 (search snip
 web-verified (B733): https://www.skybrary.aero/index.php/B733 (search snippet: climb 165/2500, 270/2000, 270/1400, M.70/1000; cruise 429 TAS M.75; desc M.70/800; TO 1600 m listed but kept 7500 ft); lower descent, FF memory B733  Boeing B733
 web-verified (B734): https://skybrary.aero/aircraft/b734 (search snippet: climb 175/3000, 270/~2000, 270, M.70/1000; cruise 430 TAS M.75; desc M.74/1500, 270; TO 2000 m listed but kept 8200 ft); FF memory B734  Boeing B734F_XP12
 web-verified (B734): https://skybrary.aero/aircraft/b734 (search snippet: climb 175/3000, 270/~2000, 270, M.70/1000; cruise 430 TAS M.75; desc M.74/1500, 270; TO 2000 m listed but kept 8200 ft); FF memory B734  Boeing B734PAX_XP12
-web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory B738  Boeing B734F
-web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory B738  Boeing B734PAX
+web-verified (B734): https://skybrary.aero/aircraft/b734 (search snippet: climb 175/3000, 270/~2000, 270, M.70/1000; cruise 430 TAS M.75; desc M.74/1500, 270; TO 2000 m listed but kept 8200 ft); FF memory B734  Boeing B734F
+web-verified (B734): https://skybrary.aero/aircraft/b734 (search snippet: climb 175/3000, 270/~2000, 270, M.70/1000; cruise 430 TAS M.75; desc M.74/1500, 270; TO 2000 m listed but kept 8200 ft); FF memory B734  Boeing B734PAX
 web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory B738  Boeing b738
 web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory B738  Boeing b738_4k
 web-verified (B738): https://skybrary.aero/aircraft/b738 (via search snippet: TO 2300 m; climb 165/3000, 290/2000, 290/2000, M.78?/1500; cruise 460 TAS M.79; desc M.78/800, 290/3500, 210); FF memory B738  Laminar Research b738
@@ -491,8 +491,8 @@ web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Cessna C172_NG_DIGITAL
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Cessna_172_Bush
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Cessna_172_BushTW
-web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Douglas A-4F
-web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Douglas A-4N
+reference-memory (A4) A4    Douglas A-4F
+reference-memory (A4) A4    Douglas A-4N
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Laminar Research Cessna_172N_EFM2
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Laminar Research Cessna_172N_G1000_EFM2
 web-verified (C172): https://www.befa.org/wp-content/uploads/2019/12/POH-Cessna-172S.pdf + planeandpilotmag C172  Laminar Research Cessna_172R_EFM2
@@ -554,10 +554,10 @@ web-verified (DHC2): https://planeandpilotmag.com/article/de-havilland-canada-dh
 web-verified (DHC2): https://planeandpilotmag.com/article/de-havilland-canada-dhc-2-beaver/ (TO50 1015) + memory FF DHC2  De Havilland SMS_Beaver_Amphib
 web-verified (DHC2): https://planeandpilotmag.com/article/de-havilland-canada-dhc-2-beaver/ (TO50 1015) + memory FF DHC2  De Havilland SMS_Beaver_Floats
 web-verified (DHC2): https://planeandpilotmag.com/article/de-havilland-canada-dhc-2-beaver/ (TO50 1015) + memory FF DHC2  De Havilland SMS_Beaver_Regular
-web-verified (DHC3): https://planeandpilotmag.com/article/de-havilland-canada-dhc-3-otter (TO50 1155); planephd 39.4 gph DHC3  De Havilland DHC6F
-web-verified (DHC3): https://planeandpilotmag.com/article/de-havilland-canada-dhc-3-otter (TO50 1155); planephd 39.4 gph DHC3  De Havilland MilViz Turbo Otter Amphib
-web-verified (DHC3): https://planeandpilotmag.com/article/de-havilland-canada-dhc-3-otter (TO50 1155); planephd 39.4 gph DHC3  De Havilland MilViz Turbo Otter Floats
-web-verified (DHC3): https://planeandpilotmag.com/article/de-havilland-canada-dhc-3-otter (TO50 1155); planephd 39.4 gph DHC3  De Havilland MilViz Turbo Otter Wheel
+web-verified (DHC6): https://dehavilland.com/twin-otter/ + https://www.nohrsc.noaa.gov/snowsurvey/twin_otter.html DHC6  De Havilland DHC6F
+reference-memory (DH3T) DH3T  De Havilland MilViz Turbo Otter Amphib
+reference-memory (DH3T) DH3T  De Havilland MilViz Turbo Otter Floats
+reference-memory (DH3T) DH3T  De Havilland MilViz Turbo Otter Wheel
 web-verified (DHC4): https://airvectors.net/avdhc4.html (158 kt) + memory FF/TO DHC4  De Havilland Caribou
 web-verified (DHC5): https://en.wikipedia.org/wiki/De_Havilland_Canada_DHC-5_Buffalo (227 kt, TO50 1210 ft) + memory FF DHC5  De Havilland Buffalo
 web-verified (DHC6): https://dehavilland.com/twin-otter/ + https://www.nohrsc.noaa.gov/snowsurvey/twin_otter.html DHC6  De Havilland DHC6
@@ -583,13 +583,13 @@ web-verified (EC35): web: T2 operators ~190-205 kg/h at 130 kt (PPRuNe) EC35  Eu
 web-verified (EFOX): https://www.brgc.co.uk/wp-content/uploads/2023/12/EuroFOX-Pilot-Operating-Handbook-560kg-issue-6.0-sept-2023.pdf (TO memory) EFOX  Aeropro VSL EuroFOX 220
 web-verified (EFOX): https://www.brgc.co.uk/wp-content/uploads/2023/12/EuroFOX-Pilot-Operating-Handbook-560kg-issue-6.0-sept-2023.pdf (TO memory) EFOX  Aeropro VSL EuroFOX 220-tundra
 web-verified (EFOX): https://www.brgc.co.uk/wp-content/uploads/2023/12/EuroFOX-Pilot-Operating-Handbook-560kg-issue-6.0-sept-2023.pdf (TO memory) EFOX  Aeropro VSL EuroFOX 240
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Hornet F1
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Hornet F3
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Hornet F4
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Hornet PR2
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Sea Hornet F20
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Sea Hornet NF21
-web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   De Havilland Sea Hornet PR22
+reference-memory (DH103)       De Havilland Hornet F1
+reference-memory (DH103)       De Havilland Hornet F3
+reference-memory (DH103)       De Havilland Hornet F4
+reference-memory (DH103)       De Havilland Hornet PR2
+reference-memory (DH103)       De Havilland Sea Hornet F20
+reference-memory (DH103)       De Havilland Sea Hornet NF21
+reference-memory (DH103)       De Havilland Sea Hornet PR22
 web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   Lockheed AI_FA-18F
 web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   Lockheed AI_FA-18F_armed
 web-verified (F18): Flight International test (415 KTAS @ 2180 kg/h) + memory F18   Lockheed FA-18F
@@ -618,28 +618,28 @@ web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory H
 web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory HAR   British Aerospace AV8B_Interceptor
 web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory HAR   British Aerospace AV8B_Long_Range
 web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory HAR   Hawker Aircraft AV8B
-web-verified (HAWK): Flight International Hawk test 900 lb/h @ M0.59 + memory HAWK  British Aerospace HS125_700
-web-verified (HAWK): Flight International Hawk test 900 lb/h @ M0.59 + memory HAWK  Lockheed F117
+table           H25B  British Aerospace HS125_700
+reference-memory (F117) F117  Lockheed F117
 web-verified (IL76): https://skybrary.aero/aircraft/il76 (search snippet: cruise 432 TAS M.78; climb/desc n/a); rest memory VKS   ilyushin_il-76_VD
 web-verified (IL86): web: LRC 7.8-9.75 t/h (airlines-inform, airwaysmag); rest memory IL86  ilyushin_il-86
 web-verified (JU52): https://aircraftinvestigation.info/airplanes/Junkers_Ju52-3m.html (315 kg/h) + memory JU52  Junkers omJu523vin
 web-verified (JU52): https://aircraftinvestigation.info/airplanes/Junkers_Ju52-3m.html (315 kg/h) + memory JU52  Junkers omJu523vinGPS
 web-verified (KODI): https://www.aopa.org/go-fly/aircraft-and-ownership/aircraft-guide/aircraft/daher-kodiak-100 (174 kt/48 gph, TO50 1468) KODI  Daher Kodiak_100
 web-verified (KODI): https://www.aopa.org/go-fly/aircraft-and-ownership/aircraft-guide/aircraft/daher-kodiak-100 (174 kt/48 gph, TO50 1468) KODI  Daher Kodiak_100_Amphib
-web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph L10   Lockheed EP-3_Orion_Aries
+table           P3    Lockheed EP-3_Orion_Aries
 web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph L10   Lockheed L12a
 web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph L10   Lockheed L12a_vintage
-web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph L10   Lockheed Model14
+reference-memory (L14) L14   Lockheed Model14
 web-verified (L18): https://en.wikipedia.org/wiki/Lockheed_Model_18_Lodestar (cruise 200 mph) + memory FF/TO L18   Lockheed omL18
 web-verified (L18): https://en.wikipedia.org/wiki/Lockheed_Model_18_Lodestar (cruise 200 mph) + memory FF/TO L18   Lockheed omL18_G430
 web-verified (L18): https://en.wikipedia.org/wiki/Lockheed_Model_18_Lodestar (cruise 200 mph) + memory FF/TO L18   Lockheed omL18_military
 web-verified (L18): https://en.wikipedia.org/wiki/Lockheed_Model_18_Lodestar (cruise 200 mph) + memory FF/TO L18   Lockheed omL18_military_G430
 web-verified (L18): https://en.wikipedia.org/wiki/Lockheed_Model_18_Lodestar (cruise 200 mph) + memory FF/TO L18   Lockheed omL18_modern
 web-verified (L188): https://www.pprune.org/freight-dogs/print-335212-lockheed-electra.html (4000-5000 lb/h, 300 kt) + memory TO L188  Lockheed Electra
-web-verified (L39): owner report 317 KTAS FL250 85-120 gph + memory L39   Albatros Flugzeugwerke Albatros_DVa
-web-verified (L39): owner report 317 KTAS FL250 85-120 gph + memory L39   De Havilland Albatross_impair
-web-verified (L39): owner report 317 KTAS FL250 85-120 gph + memory L39   De Havilland Albatross_mail
-web-verified (L39): owner report 317 KTAS FL250 85-120 gph + memory L39   De Havilland Albatross_prototype
+reference-memory (ALBD)       Albatros Flugzeugwerke Albatros_DVa
+reference-memory (DH91)       De Havilland Albatross_impair
+reference-memory (DH91)       De Havilland Albatross_mail
+reference-memory (DH91)       De Havilland Albatross_prototype
 web-verified (L410): https://en.wikipedia.org/wiki/Let_L-410_Turbolet (240 kg/h) + let.cz TODR 510 m L410  Let L410
 web-verified (LANC): Pilot's Notes May 1944 weak mixture ~200 imp gph (airpages.ru) + memory LANC  Avro LancasterBMk3
 web-verified (LANC): Pilot's Notes May 1944 weak mixture ~200 imp gph (airpages.ru) + memory LANC  Avro LancasterBMk3.V12acf
@@ -673,7 +673,7 @@ web-verified (P06T): https://www.aopa.org/go-fly/aircraft-and-ownership/aircraft
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  Piper Cherokee140
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  Piper JF_PA28_Archer_III
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  Piper JF_PA28_Archer_TX
-web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  Piper JF_PA28_Turbo_Arrow
+reference-memory (P28U) P28U  Piper JF_PA28_Turbo_Arrow
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  Piper JF_PA28_Warrior
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  PiperCherokee
 web-verified (P28A): https://planeandpilotmag.com/piper-archer-iii/ + piperowner.org (TO memory) P28A  PiperWarrior
@@ -722,11 +722,11 @@ web-verified (RV10): https://www.vansaircraft.com/wp-content/uploads/2019/01/10F
 web-verified (RV7): https://pilotfriend.com/experimental/acft7/36.htm + vansaircraft brochure (TO over 50ft est.) RV7   Vans RV-7
 web-verified (RV8): https://www.kitplanes.com/?p=14099 + pilotfriend (TO over 50ft est.) RV8   Vans RV-8
 web-verified (RV8): https://www.kitplanes.com/?p=14099 + pilotfriend (TO over 50ft est.) RV8   Vans RV-8A
-web-verified (S123): https://planephd.com/wizard/details/1299/FAIRCHILD-C-123K-Provider-specifications-performance-operating-cost-valuation (TO50 1805) ; FF memory S123  SEPECAT Jaguar_A
-web-verified (S123): https://planephd.com/wizard/details/1299/FAIRCHILD-C-123K-Provider-specifications-performance-operating-cost-valuation (TO50 1805) ; FF memory S123  SEPECAT Jaguar_AS37
-web-verified (S123): https://planephd.com/wizard/details/1299/FAIRCHILD-C-123K-Provider-specifications-performance-operating-cost-valuation (TO50 1805) ; FF memory S123  SEPECAT Jaguar_GR1_1990
-web-verified (S123): https://planephd.com/wizard/details/1299/FAIRCHILD-C-123K-Provider-specifications-performance-operating-cost-valuation (TO50 1805) ; FF memory S123  SEPECAT Jaguar_GR1_Granby
-web-verified (S123): https://planephd.com/wizard/details/1299/FAIRCHILD-C-123K-Provider-specifications-performance-operating-cost-valuation (TO50 1805) ; FF memory S123  SEPECAT Jaguar_M
+reference-memory (JAGR) JAGR  SEPECAT Jaguar_A
+reference-memory (JAGR) JAGR  SEPECAT Jaguar_AS37
+reference-memory (JAGR) JAGR  SEPECAT Jaguar_GR1_1990
+reference-memory (JAGR) JAGR  SEPECAT Jaguar_GR1_Granby
+reference-memory (JAGR) JAGR  SEPECAT Jaguar_M
 web-verified (S76): web: econ cruise 138 kt; FF memory S76   Laminar Research S-76C
 web-verified (SC7): https://aerocorner.com/aircraft/short-sc-7-skyvan/ (150 kt, TO 1580 ft) + memory FF SC7   Short Brothers Skyvan
 web-verified (SF34): https://skybrary.aero/aircraft/sf34 (TO 1271-1300 m) + memory FF SF34  SAAB SF34
@@ -745,7 +745,7 @@ web-verified (T204): web: ~3250 kg/h cruise (pprune); rest memory T204  Tupolev 
 web-verified (T204): web: ~3250 kg/h cruise (pprune); rest memory T204  Tupolev Tu-214
 web-verified (T210): https://planeandpilotmag.com/1983-cessna-turbo-210n-centurion-ii/ (TO memory) T210  Cessna Car_Centurion
 web-verified (T38): hangarmath ~200 gph cruise, T-38C idle 400-600 pph + memory T38   Northrop T38
-web-verified (T6): Plane&Pilot ~32 gph, ~140 kt cruise + memory T6    Beechcraft T-6A
+reference-memory (TEX2) TEX2  Beechcraft T-6A
 web-verified (T6): Plane&Pilot ~32 gph, ~140 kt cruise + memory T6    North American Aviation SNJ
 web-verified (T6): Plane&Pilot ~32 gph, ~140 kt cruise + memory T6    North American Aviation t6g_khamsin
 web-verified (TB30): https://en.wikipedia.org/wiki/Socata_TB_30_Epsilon (FF/TO memory) TB30  Socata TB30_Epsilon

@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>Morane-Saulnier Alcyon</Name>
-      <AircraftType>MS30</AircraftType>
+      <AircraftType></AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: table-by-name (cruise/climb/descent per type; fuel from acf). acf: Morane-Saulnier\Morane733_Alcyon_XP12\Alcyon.acf. Berju83 Appareil d'entrainement militaire (Mil trainer plane) Morane-Saunier 733 Annees 1950</Description>
+      <Description>Generated 2026-12-21. Source: reference-memory (MS73) (cruise/climb/descent per type; fuel from acf). acf: Morane-Saulnier\Morane733_Alcyon_XP12\Alcyon.acf. Berju83 Appareil d'entrainement militaire (Mil trainer plane) Morane-Saunier 733 Annees 1950</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>0</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>800.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>37.500</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>1800.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>56.250</ReserveFuelLbsGal>
       <RunwayType>SOFT</RunwayType>
-      <TaxiFuelLbsGal>2.500</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>3.750</TaxiFuelLbsGal>
       <UsableFuelLbsGal>265.129</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>52.500</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>81.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>78.750</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>112.500</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>60.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>60.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>90.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>80.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>50.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>90.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>75.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>125.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>25.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>90.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>35.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>120.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

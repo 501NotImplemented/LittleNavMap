@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>Morane-Saulnier MS760_Paris</Name>
-      <AircraftType>MS30</AircraftType>
+      <AircraftType>MS76</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: table-by-name (cruise/climb/descent per type; fuel from acf). acf: Morane-Saulnier\MS760_Paris_XP12\MS760_Paris.acf. Restauravia Morane MS760 Paris model</Description>
+      <Description>Generated 2026-12-21. Source: table (cruise/climb/descent per type; fuel from acf). acf: Morane-Saulnier\MS760_Paris_XP12\MS760_Paris.acf. Restauravia Morane MS760 Paris model</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>1</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>800.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>25.000</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>3500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>400.000</ReserveFuelLbsGal>
       <RunwayType>HARD</RunwayType>
-      <TaxiFuelLbsGal>2.500</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>40.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>2395.101</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>52.500</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>81.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>840.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>324.000</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>60.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>60.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>1200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>220.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>50.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>90.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>800.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>360.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>25.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>90.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>400.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>320.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2000.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

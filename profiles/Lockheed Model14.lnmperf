@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,36 +10,36 @@
     </Header>
     <Options>
       <Name>Lockheed Model14</Name>
-      <AircraftType>L10</AircraftType>
+      <AircraftType>L14</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: web-verified (L10): https://aircraftinvestigation.info/airplanes/Lockheed_Model_10A_Electra.html (129 kg/h) + NNAM 190 mph (cruise/climb/descent per type; fuel from acf). acf: Lockheed\Lockheed Model 14 Super Electra\Model14.acf. Gasthood civil passenger and cargo aircraft</Description>
+      <Description>Generated 2026-12-21. Source: reference-memory (L14) (cruise/climb/descent per type; fuel from acf). acf: Lockheed\Lockheed Model 14 Super Electra\Model14.acf. Gasthood civil passenger and cargo aircraft</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>0</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>1600.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>210.000</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>2500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>450.000</ReserveFuelLbsGal>
       <RunwayType>SOFT</RunwayType>
-      <TaxiFuelLbsGal>14.000</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>30.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>1933.189</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>294.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>148.500</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>630.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>162.000</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>380.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>110.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>850.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>115.000</SpeedKtsTAS>
         <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>280.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>165.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>600.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>180.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>160.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>160.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>280.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>175.000</SpeedKtsTAS>
         <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>

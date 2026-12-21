@@ -1,6 +1,6 @@
 # Little Navmap performance profiles for X-Plane 12 aircraft
 
-A collection of **792 aircraft performance files (`.lnmperf`)** for
+A collection of **791 aircraft performance files (`.lnmperf`)** for
 [Little Navmap](https://github.com/albar965/littlenavmap), covering a large
 X-Plane 12 hangar: airliners, bizjets, turboprops, GA piston aircraft,
 warbirds, military jets, helicopters, gyroplanes, ultralights and the
@@ -27,7 +27,9 @@ The profiles were produced by the script in [`generator/`](generator/):
 2. The ICAO type (or, if the `.acf` has none, a guess from the folder and
    aircraft name) is looked up in a table of typical **cruise, climb and
    descent** speeds, vertical speeds and fuel flows, plus a minimum runway
-   length.
+   length. Aircraft whose `.acf` carries another type's ICAO code, or whose
+   name is easily confused with another type, are listed in `OVERRIDE` in
+   the script.
 3. For most types these numbers were checked against POH/AFM data,
    manufacturer brochures and other public references (`generator/poh/*.py`;
    the source of each value is noted next to it).
@@ -44,10 +46,10 @@ Every profile's `Description` field says where its numbers came from:
 
 | Source tag | Meaning | Files |
 |---|---|---|
-| `web-verified` | Values checked against POH / manufacturer / reference data | 422 |
-| `reference-memory` | Typical published values for the type, not individually re-checked | 232 |
-| `table` / `table-by-name` | Generic per-type values (type from the `.acf`, or guessed from the name) | 60 |
-| `estimated`, `estimated-heli`, `estimated-rc` | No type data; estimated from engine type, Vno and fuel capacity | 78 |
+| `web-verified` | Values checked against POH / manufacturer / reference data | 392 |
+| `reference-memory` | Typical published values for the type, not individually re-checked | 267 |
+| `table` / `table-by-name` | Generic per-type values (type from the `.acf`, or guessed from the name) | 63 |
+| `estimated`, `estimated-heli`, `estimated-rc` | No type data; estimated from engine type, Vno and fuel capacity | 69 |
 
 `generator/report.txt` lists every aircraft with its type and source tag.
 

@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>De Havilland Albatross_prototype</Name>
-      <AircraftType>L39</AircraftType>
+      <AircraftType></AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: web-verified (L39): owner report 317 KTAS FL250 85-120 gph + memory (cruise/climb/descent per type; fuel from acf). acf: De Havilland\De Havilland Albatross_v2\Albatross_prototype.acf. Mike Hudson</Description>
+      <Description>Generated 2026-12-21. Source: reference-memory (DH91) (cruise/climb/descent per type; fuel from acf). acf: De Havilland\De Havilland Albatross_v2\Albatross_prototype.acf. Mike Hudson</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>0</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>2000.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>525.000</ReserveFuelLbsGal>
-      <RunwayType>SOFT</RunwayType>
-      <TaxiFuelLbsGal>35.000</TaxiFuelLbsGal>
+      <MinRunwayLengthFt>3000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>375.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>25.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>9603.000</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>735.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>285.300</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>525.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>164.700</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>1500.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>220.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>750.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>115.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>700.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>700.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>317.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>500.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>183.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>400.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>280.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>250.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>180.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>600.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>

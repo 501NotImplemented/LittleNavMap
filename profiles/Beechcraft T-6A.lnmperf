@@ -2,7 +2,7 @@
 <LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
   <AircraftPerf>
     <Header>
-      <CreationDate>2026-12-01T16:25:36+02:00</CreationDate>
+      <CreationDate>2026-12-21T09:35:46+02:00</CreationDate>
       <FileVersion>1.0</FileVersion>
       <ProgramName>Little Navmap</ProgramName>
       <ProgramVersion>3.0.18</ProgramVersion>
@@ -10,37 +10,37 @@
     </Header>
     <Options>
       <Name>Beechcraft T-6A</Name>
-      <AircraftType>T6</AircraftType>
+      <AircraftType>TEX2</AircraftType>
       <Simulator>XP12</Simulator>
-      <Description>Generated 2026-12-01. Source: web-verified (T6): Plane&amp;Pilot ~32 gph, ~140 kt cruise + memory (cruise/climb/descent per type; fuel from acf). acf: Beechcraft\T-6A Texan II XP12\T-6A.acf. David Austin, Fabrice Kauffmann, Steve De Beechcraft T-6A Texan II military trainer</Description>
+      <Description>Generated 2026-12-21. Source: reference-memory (TEX2) (cruise/climb/descent per type; fuel from acf). acf: Beechcraft\T-6A Texan II XP12\T-6A.acf. David Austin, Fabrice Kauffmann, Steve De Beechcraft T-6A Texan II military trainer</Description>
       <FuelAsVolume>0</FuelAsVolume>
       <JetFuel>1</JetFuel>
     </Options>
     <Perf>
       <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
       <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
-      <MinRunwayLengthFt>1200.000</MinRunwayLengthFt>
-      <ReserveFuelLbsGal>95.000</ReserveFuelLbsGal>
+      <MinRunwayLengthFt>2500.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>210.000</ReserveFuelLbsGal>
       <RunwayType>HARD</RunwayType>
-      <TaxiFuelLbsGal>9.500</TaxiFuelLbsGal>
+      <TaxiFuelLbsGal>21.000</TaxiFuelLbsGal>
       <UsableFuelLbsGal>1067.000</UsableFuelLbsGal>
       <Alternate>
-        <FuelFlowLbsGalPerHour>199.500</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>126.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>441.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>234.000</SpeedKtsTAS>
       </Alternate>
       <Climb>
-        <FuelFlowLbsGalPerHour>250.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>100.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>1200.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>650.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>3000.000</VertSpeedFtPerMin>
       </Climb>
       <Cruise>
-        <FuelFlowLbsGalPerHour>190.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>140.000</SpeedKtsTAS>
+        <FuelFlowLbsGalPerHour>420.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>260.000</SpeedKtsTAS>
       </Cruise>
       <Descent>
-        <FuelFlowLbsGalPerHour>80.000</FuelFlowLbsGalPerHour>
-        <SpeedKtsTAS>140.000</SpeedKtsTAS>
-        <VertSpeedFtPerMin>800.000</VertSpeedFtPerMin>
+        <FuelFlowLbsGalPerHour>200.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>240.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>2500.000</VertSpeedFtPerMin>
       </Descent>
     </Perf>
   </AircraftPerf>
