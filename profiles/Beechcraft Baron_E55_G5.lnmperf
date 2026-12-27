@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-27T17:41:16+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Beechcraft Baron_E55_G5</Name>
+      <AircraftType>BE55</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-27. Source: web-verified (BE55): POH + README of the ChordLineSims E55, own X-Plane flight tests - 21 in/2300 rpm 7760 ft, 130 KIAS cruise climb, 170 KIAS descent (climb/descent FF and runway estimated) (cruise/climb/descent per type; fuel from acf). acf: Beechcraft\Beechcraft Baron E55 G5\Baron_E55_G5.acf. ChordLineSims Beechcraft Baron 95-E55 (IO-520-C), Garmin G5, GTX 327 and GMC 507</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2400.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>114.000</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>7.600</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>966.120</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>159.600</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>168.300</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>230.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>140.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1085.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>152.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>187.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>100.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>187.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

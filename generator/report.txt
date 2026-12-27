@@ -457,6 +457,8 @@ web-verified (BE36): https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/ B
 web-verified (BE36): https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/ BE36  Beechcraft MP_A36_Tip_Tanks
 web-verified (BE36): https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/ BE36  Beechcraft PAE_REP_A36_Analog
 web-verified (BE36): https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/ BE36  Beechcraft PAE_REP_A36_Glass
+web-verified (BE55): POH + README of the ChordLineSims E55, own X-Plane flight tests - 21 in/2300 rpm 7760 ft, 130 KIAS cruise climb, 170 KIAS descent (climb/descent FF and runway estimated) BE55  Beechcraft Baron_E55
+web-verified (BE55): POH + README of the ChordLineSims E55, own X-Plane flight tests - 21 in/2300 rpm 7760 ft, 130 KIAS cruise climb, 170 KIAS descent (climb/descent FF and runway estimated) BE55  Beechcraft Baron_E55_G5
 web-verified (BE58): https://beechcraft.txtav.com/baron-g58 + planeandpilotmag 2008 G58 BE58  Laminar Research Baron_58
 web-verified (BE76): https://planephd.com/wizard/details/49/ + avweb BE76  Beechcraft JF_Duchess_76
 web-verified (BE95): https://planephd.com/research/beechcraft-b95-travel-air + B95 owners manual BE95  Beechcraft TravelAir

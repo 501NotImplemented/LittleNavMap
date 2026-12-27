@@ -1,6 +1,6 @@
 # Aircraft covered
 
-374 aircraft models plus 25 VSKYLABS RC models, 791 profiles in total. Variants are grouped.
+375 aircraft models plus 25 VSKYLABS RC models, 793 profiles in total. Variants are grouped.
 
 ## Airliners and transports (76)
 
@@ -112,7 +112,7 @@
 - Piper PA-31T3
 - Piper PA-46-500TP Meridian
 
-## General aviation (83)
+## General aviation (84)
 
 - Aermacchi AL-60 / C4M Kudu
 - Aero Ae-145
@@ -123,6 +123,7 @@
 - Aquila A210 / A211
 - Beechcraft A36 Bonanza
 - Beechcraft Baron 58
+- Beechcraft Baron E55
 - Beechcraft Duchess 76
 - Beechcraft F33 Bonanza
 - Beechcraft Travel Air
