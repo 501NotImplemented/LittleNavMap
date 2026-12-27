@@ -32,6 +32,7 @@ T['DV20'] = (110, 26, 70, 600, 32, 110, 500, 18, 1610)  # https://skybrary.aero/
 T['BE33'] = (160, 71, 100, 800, 84, 160, 700, 40, 1290)  # https://www.planephd.com/wizard/details/90/ (C33)
 T['BE35'] = (175, 84, 105, 900, 100, 175, 700, 45, 1770)  # https://planephd.com/wizard/details/873/ + planeandpilotmag (V35B)
 T['BE36'] = (170, 91, 105, 800, 108, 170, 700, 50, 1920)  # https://planeandpilotmag.com/beechcraft-1979-a36-bonanza/
+T['BE50'] = (176, 222, 110, 1000, 300, 170, 500, 120, 2000)  # D50B: X-Hangar manual, 203 mph at 7000 ft 70 percent, 1450 fpm at sea level; planeandpilotmag.com D50A 37 gph at 70 percent; climb/descent flow and runway estimated
 T['BE55'] = (187, 152, 140, 1085, 230, 187, 500, 100, 2400)  # POH + README of the ChordLineSims E55, own X-Plane flight tests - 21 in/2300 rpm 7760 ft, 130 KIAS cruise climb, 170 KIAS descent (climb/descent FF and runway estimated)
 T['BE58'] = (195, 186, 120, 1200, 220, 195, 1000, 80, 2350)  # https://beechcraft.txtav.com/baron-g58 + planeandpilotmag 2008 G58
 T['BE95'] = (170, 126, 105, 1000, 140, 170, 800, 60, 1280)  # https://planephd.com/research/beechcraft-b95-travel-air + B95 owners manual

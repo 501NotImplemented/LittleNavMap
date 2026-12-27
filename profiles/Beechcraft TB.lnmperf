@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-27T18:04:50+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Beechcraft TB</Name>
+      <AircraftType>BE50</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-27. Source: web-verified (BE50): D50B: X-Hangar manual, 203 mph at 7000 ft 70 percent, 1450 fpm at sea level; planeandpilotmag.com D50A 37 gph at 70 percent; climb/descent flow and runway estimated (cruise/climb/descent per type; fuel from acf). acf: Beechcraft\Beech Twin Bonanza D50B\TB.acf. Gerald Rader AKA 3point Twin Recip</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>0</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>2000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>166.500</ReserveFuelLbsGal>
+      <RunwayType>SOFT</RunwayType>
+      <TaxiFuelLbsGal>11.100</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>779.880</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>233.100</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>158.400</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>300.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>110.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1000.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>222.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>176.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>120.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>170.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>500.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>
