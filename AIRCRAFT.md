@@ -1,8 +1,8 @@
 # Aircraft covered
 
-375 aircraft models plus 25 VSKYLABS RC models, 793 profiles in total. Variants are grouped.
+376 aircraft models plus 25 VSKYLABS RC models, 795 profiles in total. Variants are grouped.
 
-## Airliners and transports (76)
+## Airliners and transports (77)
 
 - Airbus A220-100 / A220-300
 - Airbus A300-600ST Beluga
@@ -56,6 +56,7 @@
 - Fokker 50
 - Fokker F27 / Fairchild F-27 / FH-227
 - Ford Tri-Motor 5-AT
+- Ilyushin Il-18 / Il-22
 - Ilyushin Il-76
 - Ilyushin Il-86
 - Junkers Ju 52/3m

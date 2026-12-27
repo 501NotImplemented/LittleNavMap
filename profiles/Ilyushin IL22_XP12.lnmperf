@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LittleNavmap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://www.littlenavmap.org/schema/lnmperf.xsd">
+  <AircraftPerf>
+    <Header>
+      <CreationDate>2026-12-27T17:48:42+02:00</CreationDate>
+      <FileVersion>1.0</FileVersion>
+      <ProgramName>Little Navmap</ProgramName>
+      <ProgramVersion>3.0.18</ProgramVersion>
+      <Documentation>https://www.littlenavmap.org/lnmperf.html</Documentation>
+    </Header>
+    <Options>
+      <Name>Ilyushin IL22_XP12</Name>
+      <AircraftType>IL18</AircraftType>
+      <Simulator>XP12</Simulator>
+      <Description>Generated 2026-12-27. Source: web-verified (IL18): Il-18 flight manual (AI-20K): cruise 0.85 nominal 55 t 7200 m 640 km/h 2190 kg/h; climb 61.2 t to 8100 m table 9; descent table 12; runway length estimated (cruise/climb/descent per type; fuel from acf). acf: Ilyushin\IL18\IL22_XP12.acf. Churchella Team</Description>
+      <FuelAsVolume>0</FuelAsVolume>
+      <JetFuel>1</JetFuel>
+    </Options>
+    <Perf>
+      <ContingencyFuelPercent>5.0</ContingencyFuelPercent>
+      <ExtraFuelLbsGal>0.000</ExtraFuelLbsGal>
+      <MinRunwayLengthFt>6000.000</MinRunwayLengthFt>
+      <ReserveFuelLbsGal>4850.000</ReserveFuelLbsGal>
+      <RunwayType>HARD</RunwayType>
+      <TaxiFuelLbsGal>1100.000</TaxiFuelLbsGal>
+      <UsableFuelLbsGal>50606.840</UsableFuelLbsGal>
+      <Alternate>
+        <FuelFlowLbsGalPerHour>5061.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>310.500</SpeedKtsTAS>
+      </Alternate>
+      <Climb>
+        <FuelFlowLbsGalPerHour>6330.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>254.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>950.000</VertSpeedFtPerMin>
+      </Climb>
+      <Cruise>
+        <FuelFlowLbsGalPerHour>4820.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>345.000</SpeedKtsTAS>
+      </Cruise>
+      <Descent>
+        <FuelFlowLbsGalPerHour>3850.000</FuelFlowLbsGalPerHour>
+        <SpeedKtsTAS>255.000</SpeedKtsTAS>
+        <VertSpeedFtPerMin>1610.000</VertSpeedFtPerMin>
+      </Descent>
+    </Perf>
+  </AircraftPerf>
+</LittleNavmap>

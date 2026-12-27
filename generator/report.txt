@@ -622,6 +622,8 @@ web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory H
 web-verified (HAR): AV-8B perf charts via DCS forum ~40 lb/min cruise + memory HAR   Hawker Aircraft AV8B
 table           H25B  British Aerospace HS125_700
 reference-memory (F117) F117  Lockheed F117
+web-verified (IL18): Il-18 flight manual (AI-20K): cruise 0.85 nominal 55 t 7200 m 640 km/h 2190 kg/h; climb 61.2 t to 8100 m table 9; descent table 12; runway length estimated IL18  Ilyushin IL18_XP12
+web-verified (IL18): Il-18 flight manual (AI-20K): cruise 0.85 nominal 55 t 7200 m 640 km/h 2190 kg/h; climb 61.2 t to 8100 m table 9; descent table 12; runway length estimated IL18  Ilyushin IL22_XP12
 web-verified (IL76): https://skybrary.aero/aircraft/il76 (search snippet: cruise 432 TAS M.78; climb/desc n/a); rest memory VKS   ilyushin_il-76_VD
 web-verified (IL86): web: LRC 7.8-9.75 t/h (airlines-inform, airwaysmag); rest memory IL86  ilyushin_il-86
 web-verified (JU52): https://aircraftinvestigation.info/airplanes/Junkers_Ju52-3m.html (315 kg/h) + memory JU52  Junkers omJu523vin

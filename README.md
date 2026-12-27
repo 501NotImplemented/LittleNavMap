@@ -1,6 +1,6 @@
 # Little Navmap performance profiles for X-Plane 12 aircraft
 
-A collection of **793 aircraft performance files (`.lnmperf`)** for
+A collection of **795 aircraft performance files (`.lnmperf`)** for
 [Little Navmap](https://github.com/albar965/littlenavmap), covering a large
 X-Plane 12 hangar: airliners, bizjets, turboprops, GA piston aircraft,
 warbirds, military jets, helicopters, gyroplanes, ultralights and the
@@ -46,7 +46,7 @@ Every profile's `Description` field says where its numbers came from:
 
 | Source tag | Meaning | Files |
 |---|---|---|
-| `web-verified` | Values checked against POH / manufacturer / reference data | 394 |
+| `web-verified` | Values checked against POH / manufacturer / reference data | 396 |
 | `reference-memory` | Typical published values for the type, not individually re-checked | 267 |
 | `table` / `table-by-name` | Generic per-type values (type from the `.acf`, or guessed from the name) | 63 |
 | `estimated`, `estimated-heli`, `estimated-rc` | No type data; estimated from engine type, Vno and fuel capacity | 69 |

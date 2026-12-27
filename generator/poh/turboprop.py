@@ -28,6 +28,7 @@ T['D228'] = (200, 580, 140, 1500, 750, 200, 1200, 300, 2600)  # https://dh0f9za0
 T['D328'] = (300, 1600, 190, 1800, 2200, 270, 2000, 600, 3600)  # https://www.lunajets.com/en/fleet/fairchild-dornier/328-turboprop + aerocorner TOFL 3550 ft; FF memory
 T['L410'] = (180, 530, 120, 1300, 650, 170, 1000, 300, 1700)  # https://en.wikipedia.org/wiki/Let_L-410_Turbolet (240 kg/h) + let.cz TODR 510 m
 T['AN2'] = (97, 270, 75, 600, 360, 100, 500, 180, 1600)  # https://en.wikipedia.org/wiki/Antonov_An-2 + aircraft.com listing (160-200 L/h, TO50 1600 ft)
+T['IL18'] = (345, 4820, 254, 950, 6330, 255, 1610, 3850, 6000)  # Il-18 flight manual (AI-20K): cruise 0.85 nominal 55 t 7200 m 640 km/h 2190 kg/h; climb 61.2 t to 8100 m table 9; descent table 12; runway length estimated
 T['AN24'] = (243, 1760, 180, 1200, 2400, 230, 1200, 800, 4000)  # https://www.airlines-inform.com/commercial-aircraft/an-24.html (800 kg/h) + memory
 T['AN26'] = (237, 1980, 175, 1100, 2700, 230, 1200, 900, 4100)  # https://urga.com.ua/en/samolet-an-26.html (900 kg/h) + memory
 T['AN28'] = (165, 660, 110, 1000, 750, 160, 900, 330, 1400)  # https://en.wikipedia.org/wiki/Antonov_An-28 + airlines-inform (300 kg/h, TO run 410 m)

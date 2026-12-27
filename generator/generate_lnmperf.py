@@ -282,6 +282,8 @@ if os.path.isdir(POH):
             if len(val) != 9 or not all(isinstance(x, (int, float)) for x in val): continue
             T[m_.group(1).upper()] = tuple(float(x) for x in val)
             VER[m_.group(1).upper()] = (m_.group(3) or 'web').strip()
+# taxi and reserve fuel (lb) where the flight manual states them
+FUEL = {'IL18': (1100, 4850)}  # Il-18 flight manual: ground norm 500 kg, navigation reserve 2200 kg
 ALIAS2 = [('29_xp','L29'),('29r_xp','L29'),('29s_xp','L29'),('alpha_trainer','ALPI'),('pipistrel_at','ALPI'),('beverley','BEVE'),('buccaneer','BUCC'),('stearman','STEA'),('alize','ALIZ'),
  ('fw 190','FW90'),('fh227','FH227'),('fairchild_f-27','F27'),('fa200','FA200'),('b26b','B26'),('grob120','G120'),('he111','HE11'),
  ('ju87','JU87'),('n1k1','N1K1'),('meyers','ME20'),('voodoo','F101'),('ys-11','YS11'),('ov-10','OV10'),('yf-23','YF23'),
@@ -424,6 +426,7 @@ for dirpath, dirs, files in os.walk(ROOT):
         reserve = cff * (0.5 if (jet or heli) else 0.75)
         if rc: reserve = fuel * 0.1
         taxi = max(2.0, cff * 0.05)
+        if icao in FUEL: taxi, reserve = FUEL[icao]
         key = (icao or model, safe(name).lower())
         if key in made: continue
         jetfuel = 1 if (jet or any(x.startswith('TRB') or 'DSL' in x or 'FREE' in x for x in types)) else 0
